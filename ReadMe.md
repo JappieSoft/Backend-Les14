@@ -1,4 +1,5 @@
 # Inleiding
+
 Je hebt in de vorige opdrachten de `GenreEntity`, `PublisherEntity`, `AlbumEntity`, `ArtistEntity` en `StockEntity` toegevoegd aan je domeinmodel. Je hebt voor deze entiteiten ook de complete architectuur gebouwd, inclusief DTO's en mappers. Belangrijker nog is dat je relaties hebt gelegd tussen de entiteiten en dat je functionaliteit hebt ingebouwd om met die relaties te kunnen werken.
 
 Heb je de opdracht van vorige week niet gemaakt of niet af gekregen, dan kun je de [voorbeeld uitwerkingen](https://github.com/hogeschoolnovi/backend-springboot-vinylshop-relaties-uitwerkingen) clonen.
@@ -11,6 +12,7 @@ De sequentiediagram is een belangrijke tool om te laten zien hoe de data door jo
 Daarnaast is het ook een goede tool om te laten zien dat jij begrijpt hoe de data door jouw applicatie stroomt.
 
 Je gaat een sequentiediagram maken van de volgende functionaliteiten:
+
 1. Alle Genres ophalen.
 2. Een nieuwe Stock van een specifiek Album maken.
 3. Alle Artists van een specifiek Album ophalen.
